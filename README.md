@@ -82,4 +82,4 @@ Want something like this for your server or project? I build custom ones on comm
 
 ---
 
-Made by **Stefano Patti** · Commissions open: [pattideveloping.web.app](https://pattideveloping.web.app)
+Made by **Pattone** · Commissions open: [pattideveloping.web.app](https://pattideveloping.web.app)
