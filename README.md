@@ -1,3 +1,13 @@
+<!-- pattone:header -->
+<p align="center"><img src="images/preview.png" alt="Passione Bot" width="100%"/></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-20+-2b2b2b?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 20+"/>
+  <img src="https://img.shields.io/badge/discord.js-v14-5865F2?style=flat-square&logo=discord&logoColor=white" alt="discord.js v14"/>
+  <img src="https://img.shields.io/badge/source-private-3a3e47?style=flat-square" alt="source private"/>
+</p>
+<!-- /pattone:header -->
+
 # 🎮 Passione Bot
 
 The all-in-one Discord bot for the **Passione Studios** server. It runs as a single process with one token. It hooks into the channels and roles that already exist in the server and **replaces the old Setup Bot**: it publishes the rules, FAQ and links, and takes over the `🧠 Head Bot` role.
@@ -16,7 +26,13 @@ The all-in-one Discord bot for the **Passione Studios** server. It runs as a sin
 
 ---
 
-## Commands
+<!-- pattone:gallery -->
+## 📸 Screenshots
+
+<p align="center"><img src="images/logos.png" width="100%" alt="Logos made for the studio"/><br/><sub>Logos made for the studio</sub></p>
+<!-- /pattone:gallery -->
+
+## ⌨️ Commands
 
 ### Everyone
 
@@ -66,7 +82,7 @@ Moderators can't act on someone whose highest role is equal to or above their ow
 
 ---
 
-## Tickets
+## 🎫 Tickets
 
 1. **🎫 Open a ticket** in `🆘・support` → choose a type: `❓ Question`, `🐞 Bug / technical issue`, `🤝 Collaboration`, `🧑‍💻 Team application` or `🚨 Report`.
 2. **Team application** opens a form first: desired role, portfolio/links, experience, weekly availability.
@@ -75,11 +91,18 @@ Moderators can't act on someone whose highest role is equal to or above their ow
 5. **🔒 Close** (the author or staff): the author loses access, the channel is renamed `🔒・closed-…`, and the transcript is posted in `📥・bot-log` as a `.txt` file.
 6. **🗑️ Delete** (staff only) deletes the channel.
 
-## Source code
+## 🔒 Source code
 
-The source code is private. This page shows what the project does.
-Want something like this for your server or project? I build custom ones on commission: [pattideveloping.web.app](https://pattideveloping.web.app)
+> [!NOTE]
+> The source code is private: this page shows what the project does.
+> Want something like this for your server or project? I build custom ones on commission: [pattideveloping.web.app](https://pattideveloping.web.app)
 
+<!-- pattone:footer -->
 ---
 
-Made by **Pattone** · Commissions open: [pattideveloping.web.app](https://pattideveloping.web.app)
+<p align="center">
+  <a href="https://pattideveloping.web.app"><img src="https://img.shields.io/badge/Commissions-open-f26b1d?style=for-the-badge" alt="Commissions open"/></a>
+  <a href="https://www.fiverr.com/pattonee"><img src="https://img.shields.io/badge/Fiverr-pattonee-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/></a>
+  <a href="https://github.com/Pattonee"><img src="https://img.shields.io/badge/More_projects-Pattonee-2b2b2b?style=for-the-badge&logo=github&logoColor=white" alt="More projects"/></a>
+  <br/><sub>Made by <b>Pattone</b></sub>
+</p>
